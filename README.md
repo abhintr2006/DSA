@@ -59,11 +59,11 @@ Terminal simulator executing data structure operations step by step.
 
 ## System Architecture
 
-![System Architecture](./system-architecture.drawio.svg)
+![System Architecture](./public/system-architecture.drawio.svg)
 
 ### Full Stack Linkage
 
-![Full Stack Architecture](./fullstack.svg)
+![Full Stack Architecture](./public/fullstack.svg)
 
 ## Contributors
 

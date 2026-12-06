@@ -32,8 +32,8 @@ logs
 README.md
 SECURITY.md
 LICENSE
-/fullstack.svg
-/system-architecture.drawio.svg
+/public/fullstack.svg
+/public/system-architecture.drawio.svg
 vercel.json
 
 # Docker files
