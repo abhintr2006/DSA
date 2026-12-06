@@ -1,11 +1,42 @@
+# Dependencies & build output
 node_modules
+.pnpm-store
 dist
+dist-ssr
+coverage
+
+# Git & CI
 .git
+.gitignore
 .github
+
+# Editors & OS
 .vscode
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment & logs
 .env
-.env.local
-npm-debug.log
+.env.*
+!.env.example
+logs
+*.log
+*.local
+
+# Docs & non-runtime repo assets
+README.md
+SECURITY.md
+LICENSE
+/fullstack.svg
+/system-architecture.drawio.svg
+vercel.json
+
+# Docker files
 docker-compose.yml
 Dockerfile
 .dockerignore
